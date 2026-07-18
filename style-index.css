@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+/* isso é para mudar a fonte das letras no site */ 
+body{
+    color: rgb(29, 12, 12);
+    /*isso é para mudar a cor das letras como um todo*/
+    font-family: "Cabin";
+    /* isso é para deixar a fonte nas letras*/ 
+    background-image: url(fundo_tela.png);
+    /*isso é para mudar a tela de funfo do site*/
+    background-size: cover;
+    /*trabalhar com o tamanho da imagem de fundo*/
+    background-attachment: fixed;
+    /*para deixar a imagem de fundo fixa*/
+}
+article{
+    background-color: blanchedalmond;
+    /* da para colocar cada quadrado de uma cor é só mudar no index html e colocar o id em cada um ou classe para mais de um */
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: pink;
+    /*mudar a cor do fundo do topo*/
+    padding: 40px;
+    text-align: center;
+    /* isso é para deixar os elementos centralizados no topo*/
+}
+header img {
+    width: 300px;
+    /* largura da imagem*/
+    height: auto; 
+    /* comprimento*/
+}
+nav a { 
+    color: black;
+    background-color: rgb(238, 158, 185);
+    padding: 6px 15px;
+    margin: 0 4px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    /* todo isso é para mudar a parte de cima do site*/
+}
+nav a:hover{ 
+    color: wheat;
+    background-color: rgb(194, 65, 103);
+    /* isso é para mudar a cor dos elementos do topo*/
+}
+main{
+    margin: 20px;
+}
+h1{
+    color: rgb(213, 39, 94);
+    text-align: center;
+    margin-bottom: 15px;
+    /* isso é para dar cor ao título*/ 
+}
+#descrição {
+    text-align: center;
+    width: 780px;
+    margin: 0 auto;
+}
+section{
+    width: 780px;
+    margin: 0 auto;
+}
+article{
+    text-align: center;
+    background-color: rgb(225, 155, 194);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 23px 0;
+    /* isso é para mudar o centro do site*/
+    box-shadow: 0px 0px 6px #888888;
+}
+article h2{
+    color: #f0e69f;
+    margin-bottom: 8px;
+}
+article p{ 
+    margin-bottom: 16px;
+}
+article a { 
+    text-decoration: none;
+    color: white;
+    background-color: rgb(238, 70, 101);
+    /* mudas os botoes do centro*/
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+article a:hover {
+    color:black;
+    background-color: rgb(230, 236, 155);
+}
+footer{
+    background-color: pink;
+    padding: 20px 0px;
+    text-align: center;
+    /* mudar a parte de baixo do site*/
+}
+footer div{
+    margin-top: 10px;
+}
+footer div img{
+    width: 24px;
+    height: auto;
+    margin: 0px 6px;
+}
+footer a {
+    text-decoration: none;
+}
+footer div img:hover {
+    transform: scale (1.1);
+}
